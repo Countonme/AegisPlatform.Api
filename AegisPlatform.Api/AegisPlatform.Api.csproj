@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>2697630e-686b-4b29-bc81-f95fe7e50333</UserSecretsId>
+    <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.9" />
+    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.23.0" />
+    <PackageReference Include="SNetLogs" Version="1.0.5" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.2.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AegisPlatform.DAL\AegisPlatform.DAL.csproj" />
+    <ProjectReference Include="..\AegisPlatform.Domain\AegisPlatform.Domain.csproj" />
+    <ProjectReference Include="..\AegisPlatform.Infrastructure\AegisPlatform.Infrastructure.csproj" />
+    <ProjectReference Include="..\AegisPlatform.Service\AegisPlatform.Service.csproj" />
+  </ItemGroup>
+
+</Project>

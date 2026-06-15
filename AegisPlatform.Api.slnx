@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AegisPlatform.Api/AegisPlatform.Api.csproj" />
+  <Project Path="AegisPlatform.DAL/AegisPlatform.DAL.csproj" />
+  <Project Path="AegisPlatform.Domain/AegisPlatform.Domain.csproj" />
+  <Project Path="AegisPlatform.Infrastructure/AegisPlatform.Infrastructure.csproj" />
+  <Project Path="AegisPlatform.Service/AegisPlatform.Service.csproj" />
+</Solution>
